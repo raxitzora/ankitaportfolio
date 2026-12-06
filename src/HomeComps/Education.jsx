@@ -104,7 +104,7 @@ const Education = () => {
     <section
       ref={sectionRef}
       id="education"
-      className="relative isolate w-full min-h-svh
+      className="scroll-mt-24 relative isolate w-full min-h-svh
         overflow-hidden
 
         bg-[#F0EEE9] text-[#242424]

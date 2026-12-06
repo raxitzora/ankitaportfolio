@@ -115,7 +115,7 @@ const Work = () => {
   return (
     <section
       id="work"
-      className="relative w-full
+      className="scroll-mt-24 relative w-full
 
         bg-[#F0EEE9] text-[#242424]
         dark:bg-black dark:text-white

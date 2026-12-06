@@ -10,8 +10,11 @@ const SmoothScroll = ({ children }) => {
       duration: 1.2,
       smoothWheel: true,
       wheelMultiplier: 1,
-      anchors: true,
       autoRaf: true,
+
+      anchors: {
+        offset: -96,
+      },
     });
 
     return () => {
@@ -19,7 +22,7 @@ const SmoothScroll = ({ children }) => {
     };
   }, []);
 
-  return <>{children}</>;
+  return children;
 };
 
 export default SmoothScroll;

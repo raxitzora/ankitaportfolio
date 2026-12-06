@@ -14,28 +14,28 @@ import ThemeToggle from "./ThemeToggle";
 const navLinks = [
   {
     name: "HOME",
-    href: "/",
+    href: "/#home",
     number: "01",
     accent: "bg-[#C9DB85] dark:bg-[#C6FF00]",
     description: "The beginning",
   },
   {
     name: "WORK",
-    href: "/work",
+    href: "/#work",
     number: "02",
     accent: "bg-[#CDB9F5] dark:bg-[#A78BFA]",
     description: "Ideas brought to life",
   },
   {
     name: "EDUCATION",
-    href: "/education",
+    href: "/#education",
     number: "03",
     accent: "bg-[#F5AC98] dark:bg-[#FF7959]",
     description: "The creative journey",
   },
     {
     name: "Contact Me",
-    href: "/contact",
+    href: "/#contact",
     number: "04",
     accent: "bg-[#C9DB85] dark:bg-[#C6FF00]",
     description: "The network",
@@ -366,107 +366,106 @@ const Navbar = () => {
 
             <ThemeToggle />
 
-            {/* =========================
-                CONTACT BUTTON
-            ========================= */}
+    
+{/* CONTACT BUTTON */}
 
-            <Link
-              href="/contact"
-              onClick={() => setMenuOpen(false)}
-              aria-label="Contact me"
-              className="group relative isolate
-                overflow-hidden shrink-0
-                inline-flex items-center justify-center
-                gap-2 sm:gap-3
+<Link
+  href="/#contact"
+  onClick={() => setMenuOpen(false)}
+  aria-label="Contact me"
+  className="group relative isolate
+    overflow-hidden shrink-0
+    inline-flex items-center justify-center
+    gap-2 sm:gap-3
 
-                size-9 sm:size-auto
-                rounded-full border
+    size-9 sm:size-auto
+    rounded-full border
 
-                border-black/30
-                dark:border-white/40
+    border-black/30
+    dark:border-white/40
 
-                sm:px-5 sm:py-3
-                md:px-7 md:py-4
+    sm:px-5 sm:py-3
+    md:px-7 md:py-4
 
-                text-[9px] sm:text-xs md:text-sm
-                font-medium uppercase tracking-wider
-                whitespace-nowrap
+    text-[9px] sm:text-xs md:text-sm
+    font-medium uppercase tracking-wider
+    whitespace-nowrap
 
-                transition-[color,border-color,transform,scale]
-                duration-300
+    transition-[color,border-color,transform,scale]
+    duration-300
 
-                hover:border-[#C9DB85]
-                dark:hover:border-[#C6FF00]
+    hover:border-[#C9DB85]
+    dark:hover:border-[#C6FF00]
 
-                hover:text-black
-                dark:hover:text-black
+    hover:text-black
+    dark:hover:text-black
 
-                focus-visible:text-black
-                dark:focus-visible:text-black
+    focus-visible:text-black
+    dark:focus-visible:text-black
 
-                focus-visible:outline-2
-                focus-visible:outline-[#7043BA]
-                dark:focus-visible:outline-[#A78BFA]
+    focus-visible:outline-2
+    focus-visible:outline-[#7043BA]
+    dark:focus-visible:outline-[#A78BFA]
 
-                active:scale-95
+    active:scale-95
 
-                motion-reduce:transition-none"
-            >
-              {/* WATERFALL FILL */}
+    motion-reduce:transition-none"
+>
+  {/* WATERFALL FILL */}
 
-              <span
-                aria-hidden="true"
-                className="absolute inset-0 -z-10
+  <span
+    aria-hidden="true"
+    className="absolute inset-0 -z-10
 
-                  bg-[#C9DB85]
-                  dark:bg-[#C6FF00]
+      bg-[#C9DB85]
+      dark:bg-[#C6FF00]
 
-                  -translate-x-full
-                  group-hover:translate-x-0
-                  group-focus-visible:translate-x-0
+      -translate-x-full
+      group-hover:translate-x-0
+      group-focus-visible:translate-x-0
 
-                  transition-[transform,translate,background-color]
-                  duration-500
-                  ease-[cubic-bezier(0.76,0,0.24,1)]
+      transition-[transform,translate,background-color]
+      duration-500
+      ease-[cubic-bezier(0.76,0,0.24,1)]
 
-                  motion-reduce:transition-none"
-              />
+      motion-reduce:transition-none"
+  />
 
-              {/* DESKTOP CONTACT TEXT */}
+  {/* DESKTOP CONTACT TEXT */}
 
-              <span className="hidden sm:inline">
-                Contact Me
-              </span>
+  <span className="hidden sm:inline">
+    Contact Me
+  </span>
 
-              {/* MOBILE CONTACT ICON */}
+  {/* MOBILE CONTACT ICON */}
 
-              <svg
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="1.5"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                aria-hidden="true"
-                className="size-4 sm:hidden"
-              >
-                <rect
-                  x="3"
-                  y="5"
-                  width="18"
-                  height="14"
-                  rx="2"
-                />
+  <svg
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    strokeWidth="1.5"
+    strokeLinecap="round"
+    strokeLinejoin="round"
+    aria-hidden="true"
+    className="size-4 sm:hidden"
+  >
+    <rect
+      x="3"
+      y="5"
+      width="18"
+      height="14"
+      rx="2"
+    />
 
-                <path d="m3 7 9 6 9-6" />
-              </svg>
+    <path d="m3 7 9 6 9-6" />
+  </svg>
 
-              {/* DESKTOP ANIMATED ARROW */}
+  {/* DESKTOP ANIMATED ARROW */}
 
-              <span className="hidden sm:inline-flex">
-                <AnimatedArrow />
-              </span>
-            </Link>
+  <span className="hidden sm:inline-flex">
+    <AnimatedArrow />
+  </span>
+</Link>
           </div>
         </div>
       </nav>

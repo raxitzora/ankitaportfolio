@@ -211,8 +211,9 @@ const HomeTop = () => {
 
   return (
  <section
+ id="home"
   ref={sectionRef}
-  className="relative isolate w-full min-h-svh
+  className="scroll-mt-24 relative isolate w-full min-h-svh
     overflow-hidden flex flex-col justify-center
 
     bg-[#F0EEE9] text-[#242424]
