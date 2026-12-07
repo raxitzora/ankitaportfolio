@@ -11,6 +11,7 @@ import Navbar from "@/components/Navbar";
 import SmoothScroll from "@/components/SmoothScroll";
 import CustomCursor from "@/components/CustomCursor";
 import ThemeProvider from "@/components/ThemeProvider";
+import Loader from "@/components/Loader";
 
 // ===============================
 // FONT CONFIGURATION
@@ -73,6 +74,7 @@ export default function RootLayout({ children }) {
   "
 >
         <ThemeProvider>
+          <Loader />
 
           {/* CUSTOM ANIMATED CURSOR */}
           <CustomCursor />
